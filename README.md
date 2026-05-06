@@ -1,2 +1,4 @@
 # Laboratory-Login-Form
-IT 112 Web Systems and Technology Laboratory 6: Introduction to JavaScript
+A laboratory exercise for IT 112: Web Systems and Technology focused on implementing basic JavaScript to handle form interactivity and client-side validation.
+
+Created by: Medallon, Zeendy Grace
